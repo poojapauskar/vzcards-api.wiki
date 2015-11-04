@@ -1,4 +1,4 @@
-##** Welcome to the vzcards-api wiki!**
+## Welcome to the vzcards-api wiki!
 
 ### [Register](https://vzcards-api.herokuapp.com/register/)
 * New users register on vzcards using their mobile no. 
