@@ -52,6 +52,11 @@ For example: If a vzcard friend A has Item 1 and another vzcard friend B need It
 ### [Upload Image](https://vzcards-api.herokuapp.com/upload_image/)
 * Used to upload image for profile and to upload ticket image.
 
+### [History](https://vzcards-api.herokuapp.com/history/)
+* Used to view details of tickets created and response received for our tickets.
+
+### [Remove Ticket](https://vzcards-api.herokuapp.com/remove_ticket/)
+* Used to delete our tickets.
 
 
 
