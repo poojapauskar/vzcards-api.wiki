@@ -30,6 +30,9 @@ If his mobile number is in DND list or if the user has not received OTP on verif
 * A user can edit his profile details by making a call to this API.
 * The user can edit and update his firstname, lastname, email, industry, company, address, city, pin code, photo.
 
+### [Get My Friends](https://vzcards-api.herokuapp.com/get_my_friends/)
+* To get vzcard users present in my contact list. 
+
 ### [Add Feeds](https://vzcards-api.herokuapp.com/ticket_create/)
 * To add a feed or ticket. 
 * The feed includes question(want or has), item, its description, created date, date validity, ticket id and ticket photo. 
